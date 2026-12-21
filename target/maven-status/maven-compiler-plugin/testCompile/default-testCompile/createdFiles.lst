@@ -1,0 +1,6 @@
+com\parabank\stepdefs\LoginSteps.class
+com\parabank\pages\LoginPage.class
+com\parabank\utils\DriverFactory.class
+com\parabank\pages\AccountsOverviewPage.class
+com\parabank\hooks\Hooks.class
+com\parabank\runners\TestRunner.class
